@@ -34,11 +34,11 @@ while True:
 
     print("Distanta dintre cele doua puncte este:", rezultat)
 
-    raspuns = input("Doriti sa calculati alta distanta? (da/nu): ").strip().lower()
+    raspuns = input("vrei sa calculezi inca o distanta? (da/nu): ").strip().lower()
 
     while raspuns not in ["da", "nu"]:
-        raspuns = input("Introduceti doar da sau nu: ").strip().lower()
+        raspuns = input("alege doar da sau nu: ").strip().lower()
 
     if raspuns == "nu":
-        print("Programul s-a incheiat.")
+        print("bye bye")
         break

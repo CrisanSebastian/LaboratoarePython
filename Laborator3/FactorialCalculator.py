@@ -27,6 +27,9 @@ def citeste_numar():
                 print("Introduceti un numar pozitiv")
             else:
                 return numar
+        finally:
+            print("")
+
 
 
 while True:
