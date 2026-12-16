@@ -42,7 +42,6 @@ def inverted_index(documents):
 
     return index
 
-
 def read_documents():
     documents = []
 
