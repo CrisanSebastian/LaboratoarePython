@@ -20,36 +20,37 @@ def word_frequency(text):
     return frequencies
 
 
-running = True
+def main():
+    running = True
 
-while running:
-    try:
-        text = input("scrie propozitia: ")
-    except (EOFError, KeyboardInterrupt):
-        print("\nBye bye!")
-        break
-
-    frequencies = word_frequency(text)
-
-    if not frequencies:
-        print("Sunt 0 cuvinte. incearca iar cu alta propozitie")
-        continue
-
-    print(frequencies)
-
-    while True:
+    while running:
         try:
-            answer = input("Vrei să rulezi din nou? (da/nu): ").strip().casefold()
+            text = input("scrie propozitia: ")
         except (EOFError, KeyboardInterrupt):
-            print("\nBye bye!")
-            running = False
+            print("\nbye bye!")
             break
 
-        if answer in ("da", "d"):
-            break
-        elif answer in ("nu", "n"):
-            print("bye bye!")
-            running = False
-            break
-        else:
-            print("raspunde doar cu «da» sau «nu».")
+        frequencies = word_frequency(text)
+
+        if not frequencies:
+            print("Sunt 0 cuvinte. incearca iar cu alta propozitie")
+            continue
+
+        print(frequencies)
+
+        while True:
+            try:
+                answer = input("rulezi din nou? (da/nu): ").strip().casefold()
+            except (EOFError, KeyboardInterrupt):
+                print("\nbye bye!")
+                running = False
+                break
+
+            if answer in ("da", "d"):
+                break
+            elif answer in ("nu", "n"):
+                print("bye bye!")
+                running = False
+                break
+            else:
+                print("raspunde doar cu da sau nu.")

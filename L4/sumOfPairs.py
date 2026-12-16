@@ -88,9 +88,3 @@ def main():
         if not ask_to_run_again():
             print("bye bye")
             break
-
-
-try:
-    main()
-except (EOFError, KeyboardInterrupt):
-    print("bye bye")

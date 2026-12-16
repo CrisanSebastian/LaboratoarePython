@@ -73,6 +73,7 @@ def ask_to_run_again():
         print("raspunde cu «da» sau «nu».")
 
 
+
 def main():
     while True:
         documents = read_documents()
@@ -86,9 +87,3 @@ def main():
         if not ask_to_run_again():
             print("bye bye")
             break
-
-
-try:
-    main()
-except (EOFError, KeyboardInterrupt):
-    print("\nbye bye")
